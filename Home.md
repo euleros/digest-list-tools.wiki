@@ -6,8 +6,6 @@ IMA Digest Lists extension is composed of two parts:
 
 - user space tools: https://github.com/euleros/digest-list-tools (tag: v0.2)
 
-Detailed documentation of each software can be found in the Wiki section.
-
 
 # INSTALLATION INSTRUCTIONS
 
